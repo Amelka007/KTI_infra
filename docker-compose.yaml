@@ -1,7 +1,7 @@
 name: lab4
 services:
   nginx:
-    image: "nginx:1.29.2"
+    image: "mirror.gcr.io/nginx:1.29.2"
     container_name: nginx
     ports:
       - "80:80"
@@ -26,7 +26,7 @@ services:
         condition: service_healthy
 
   postgres:
-    image: "postgres:18-alpine"
+    image: "mirror.gcr.io/postgres:18-alpine"
     container_name: postgres
     env_file:
       - postgres.env
